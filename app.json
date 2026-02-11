@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "ShopNow",
+    "slug": "ecommerce-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shopnow.ecommerce"
+    },
+    "android": {
+      "package": "com.shopnow.ecommerce"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
