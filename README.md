@@ -71,13 +71,7 @@ E-commerce/
 
 ## ✨ Features
 
-- ✅ User authentication (login/register)
-- ✅ Product listing with categories
-- ✅ Product search and filtering
-- ✅ Shopping cart with persistence
-- ✅ User profile and settings
-- ✅ Modern UI with React Navigation
-- ✅ API integration with fakestoreapi.com
+
 
 ---
 
@@ -97,3 +91,4 @@ E-commerce/
 npm install
 npx expo install
 ```
+
